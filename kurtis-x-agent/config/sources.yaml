@@ -1,0 +1,48 @@
+# News and signal sources for Kurtis X Content Agent MVP.
+# RSS-first. Add API/X connectors later.
+crypto:
+  - name: CoinDesk
+    type: rss
+    url: https://www.coindesk.com/arc/outboundfeeds/rss/
+  - name: Decrypt
+    type: rss
+    url: https://decrypt.co/feed
+  - name: Blockworks
+    type: rss
+    url: https://blockworks.co/feed
+  - name: Cointelegraph
+    type: rss
+    url: https://cointelegraph.com/rss
+
+ai:
+  - name: OpenAI Blog
+    type: rss
+    url: https://openai.com/news/rss.xml
+  - name: Google DeepMind Blog
+    type: rss
+    url: https://deepmind.google/blog/rss.xml
+  - name: NVIDIA Blog
+    type: rss
+    url: https://blogs.nvidia.com/feed/
+  - name: Hugging Face Blog
+    type: rss
+    url: https://huggingface.co/blog/feed.xml
+
+macro:
+  - name: Federal Reserve Press Releases
+    type: rss
+    url: https://www.federalreserve.gov/feeds/press_all.xml
+  - name: U.S. Treasury Press Releases
+    type: rss
+    url: https://home.treasury.gov/news/press-releases/rss
+
+watch_keywords:
+  tokens: [BTC, ETH, SOL, BNB, XRP, TON, SUI, SEI]
+  narratives: [AI Agent, DeAI, RWA, stablecoin, ETF, perps, listing, launchpool, DePIN, PayFi, restaking]
+  exchanges: [Binance, OKX, Bybit, Coinbase, Upbit, Bithumb, Kraken]
+
+x_accounts_future:
+  # V0.2+: replace with X API/list ingestion or manual CSV export.
+  exchanges: [binance, okx, bybit_official, coinbase]
+  builders: [VitalikButerin, cz_binance, sama, openai, nvidia]
+  notes: "MVP does not scrape X directly. Add official X API integration after tone and risk review stabilize."

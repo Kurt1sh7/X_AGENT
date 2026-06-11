@@ -1,0 +1,33 @@
+project:
+  name: kurtis-x-agent
+  account: "@Kurt1sh"
+  timezone: Asia/Tokyo
+  default_language_mix: CN/Mixed/EN
+
+mvp:
+  human_review_required: true
+  auto_publish_enabled: false
+  daily_post_target_min: 5
+  daily_post_target_max: 7
+
+scoring_weights:
+  market_impact: 0.25
+  price_or_capital_impact: 0.20
+  cn_discussion_value: 0.15
+  ai_crypto_relevance: 0.15
+  persona_fit: 0.15
+  controversy_or_interaction: 0.10
+
+risk_rules:
+  banned_claims:
+    - unconfirmed listing
+    - direct buy or sell advice
+    - private client information
+    - internal exchange communication
+    - price guarantee
+    - market manipulation implication
+  required_hedges:
+    - from public information
+    - possible
+    - worth watching
+    - not financial advice
